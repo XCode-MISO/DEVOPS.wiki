@@ -8,6 +8,8 @@ Se configuró el environment de AWS Beanstalk para que desplegara con una sólo 
 
 Para validar que el despliegue estuviera en ejecución se hizo un llamado a la url de dominio de aws beanstalk. En este caso [a esta](http://immutable-beanstalk-env.eba-ccx2tf7k.us-east-1.elasticbeanstalk.com/). Con el path `/blacklists/test@gmail.com` y un Bearer token válido.
 
+![image](https://github.com/user-attachments/assets/721a66f2-602e-44ec-b68a-890cdae23d3c)
+
 ### El tiempo total de un despliegue (en minutos y segundos).
 
 Como se ve en la imágen inferior, se demoró 11 minutos en desplegar desde 0. 
